@@ -72,6 +72,29 @@ Möchtest du ein Angebot ausprobieren?
             </div>
         </a>
     </div>
+
+
+
+<div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/volly-plausch-kacheln.jpg' | relative_url }}')">
+        <a href="{{ '/volleyball-plausch' | relative_url }}">
+            <div class="kachel-inhalt">
+                <div class="kachel-titel">Volleyball – Casual Game</div>
+                <div class="kachel-beschreibung">(1 hour, Fr. 160.– / per year)</div>
+            </div>
+        </a>
+    </div>
+    <div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/volley5_kachel2.jpeg' | relative_url }}')">
+        <a href="{{ '/volleyball' | relative_url }}">
+            <div class="kachel-inhalt">
+                <div class="kachel-titel">Volleyball – 1st league</div>
+                <div class="kachel-beschreibung">(1½ hours, Fr. 220.– / per year)</div>
+            </div>
+        </a>
+    </div>
+
+
+
+
     <div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/fitness_kachel.png' | relative_url }}')">
         <a href="{{ '/fitness' | relative_url }}">
             <div class="kachel-inhalt">
