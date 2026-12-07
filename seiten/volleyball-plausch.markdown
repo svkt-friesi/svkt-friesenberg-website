@@ -1,34 +1,34 @@
 ---
 layout: jede-seite
-title: Volleyball Plausch . . . Volleyball – Casual Game
+title: Volleyball Plausch . . . <em>Volleyball – Casual Game</em>
 permalink: /volleyball-plausch/
 ---
 
 <div class="grundtext">
     Die Volleyballerinnen (ab 16-Jährige bis oben offen) treffen sich wöchentlich, um eine Stunde Volleyball zu spielen. Ob eher Anfängerin oder bereits schon längere Zeit Volleyballerin – in dieser Gruppe werden Techniken gelernt, gefestigt und danach im Spiel umgesetzt. Wir freuen uns auf viele interessierte Frauen, die in der Plauschgruppe Volleyball spielen möchten. Eine erfahrene 1.-Liga-Spielerin leitet diese Gruppe.<br><br>
     
-    The women’s volleyball team (ages 16 and up) meets weekly to play volleyball for an hour. Whether you’re a beginner or have been playing for a while, this group focuses on learning and refining techniques and then putting them into practice during games. We look forward to welcoming many interested women who’d like to play volleyball in this Casual Game group. The group is led by an experienced player from the 1st league.<br><br><br>
+    <em>The women’s volleyball team (ages 16 and up) meets weekly to play volleyball for an hour. Whether you’re a beginner or have been playing for a while, this group focuses on learning and refining techniques and then putting them into practice during games. We look forward to welcoming many interested women who’d like to play volleyball in this Casual Game group. The group is led by an experienced player from the 1st league.</em><br><br><br>
 
 {% include probetraining.md %}
 
-<h3> Trial Class </h3>
+<h3><em> Trial Class </em></h3>
 
-Would you like to try this out?
+<em>Would you like to try this out?</em>
 
-<a href="https://forms.gle/1yVxyMyY5YpcwLf28" target="_blank" rel="noopener">You can register online here</a>
+<em><a href="https://forms.gle/1yVxyMyY5YpcwLf28" target="_blank" rel="noopener">You can register online here</a></em>
 <br><br>
 
     <h2> Donnerstag (Plauschgruppe)<br>
-     Thursday («Volleyball – Casual Game»)</h2>
-    <h3> Zeit / Time:</h3>
-    19 bis 20.15 Uhr / 7:00 p.m. to 8:15 p.m.
-    <h3> Ort: / Location:</h3>
+    <em>Thursday («Volleyball – Casual Game»)</em></h2>
+    <h3> Zeit / <em>Time:</em></h3>
+    19 bis 20.15 Uhr / <em>7:00 p.m. to 8:15 p.m.</em>
+    <h3> Ort: / <em>Location:</em></h3>
     <a href="https://maps.app.goo.gl/22NG1s4sk9A81tXZ9" target="_blank">Sporthalle Manegg,</a><br>
     Tannenrauchstrasse 10, 8038 Zürich
     <br><br>
     
 
-    <a href="{{ '/' | relative_url }}">Zurück zu Home / Back to Home</a>
+    <a href="{{ '/' | relative_url }}">Zurück zu Home / <em>Back to Home</em></a>
 
 </div>
 
