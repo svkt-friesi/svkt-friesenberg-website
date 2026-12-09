@@ -22,7 +22,7 @@ Would you like to try this out?</em>
 <br><br>
 
     <h2> Donnerstag (1. Liga-Spielerinnen)<br>
-    <em>Thursday (First Division Players) </em></h2>
+    <em>Thursday (1st league Players) </em></h2>
     <h3> Zeit / <em>Time:</em></h3>
     20 bis 21.45 Uhr / <em>8:00 p.m. to 9:45 p.m.</em>
     <h3> Ort: / <em>Location:</em></h3>
