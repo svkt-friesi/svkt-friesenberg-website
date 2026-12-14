@@ -5,7 +5,7 @@ permalink: /volleyball/
 ---
 
 <div class="grundtext">
-    Die Volleyballerinnen (ab 18-Jährige bis oben offen) trainieren wöchentlich 1¾ Stunden. Das Team spielt in der 1. Liga (ohne Lizens). Das heisst, dass vom August bis Dezember die Vorrunden der Mätche ausgetragen und vom Januar bis April die Rückrunden gespielt werden.<br><br>
+    Die Volleyballerinnen (ab 18-Jährige bis oben offen) trainieren wöchentlich 1¾ Stunden. Das Team spielt in der 1. Liga (ohne Lizenz). Das heisst, dass vom August bis Dezember die Vorrunden der Matches ausgetragen und vom Januar bis April die Rückrunden gespielt werden.<br><br>
     <em>The women's volleyball team (ages 18 and up) practices 1¾ hours a week. The team plays in the 1st league (without licenses). This means that the first half of the season is played from August through December, and the second half is played from January through April.</em><br><br>
 
 <h3> Achtung</h3>
@@ -21,7 +21,7 @@ Would you like to try this out?</em>
 <em><a href="https://forms.gle/1yVxyMyY5YpcwLf28" target="_blank" rel="noopener">You can register online here</a></em>
 <br><br>
 
-    <h2> Donnerstag (1. Liga-Spielerinnen)<br>
+    <h2> Donnerstag (1.-Liga-Spielerinnen)<br>
     <em>Thursday (1st league Players) </em></h2>
     <h3> Zeit / <em>Time:</em></h3>
     20 bis 21.45 Uhr / <em>8:00 p.m. to 9:45 p.m.</em>

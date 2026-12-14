@@ -18,12 +18,12 @@ Möchtest du ein Angebot ausprobieren?
 ### Mit Jahresbeitrag
 [Volleyball]({{ '/volleyball' | relative_url }})<br>
 [Gymnastik]({{ '/gymnastik' | relative_url }})<br>
-[Gymnastik für Seriorinnen]({{ '/sen-gym' | relative_url }})<br>
+[Gymnastik für Seniorinnen]({{ '/sen-gym' | relative_url }})<br>
 [Fitness]({{ '/fitness' | relative_url }})<br><br>
 
 ### Kurs – Semesterbeitrag
 [Latin-Aerobic-Dance]({{ '/lada' | relative_url }})<br>
-[Aqua-Gymnastiik]({{ '/aqua' | relative_url }})<br>
+[Aqua-Gymnastik]({{ '/aqua' | relative_url }})<br>
 [Pilates für Alle]({{ '/pilates' | relative_url }})<br><br>
 
 Kursfreie Zeit, während der Zürcher Schulferienzeit:<br>

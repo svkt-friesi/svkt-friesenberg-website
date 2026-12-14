@@ -5,7 +5,7 @@ permalink: /pilates/
 ---
 
 <div class="grundtext">
-    Auch im 2026 ist unser Pilates-Angebot für ALLE offen. Das heisst, dass Frauen und Männer gemeinsam am Pilates-Training teilnehmen können.
+    Auch im Jahr 2026 ist unser Pilates-Angebot für ALLE offen. Das heisst, dass Frauen und Männer gemeinsam am Pilates-Training teilnehmen können.
 
     Pilates gibt ein starkes Körpergefühl, eine gute Haltung und elegante Bewegungen. Auch das Zusammenspiel von Atmung und Bewegung, Kraft und Beweglichkeit führt zu einem verbesserten Bewegungs- und Körpergefühl.<br><br>
 
