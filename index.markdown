@@ -9,6 +9,10 @@ title: Sport für Frauen – in Zürich, Friesenberg
 Du möchtest Sport treiben? Du bist neu in Zürich Wiedikon und auf der Suche nach einem neuen Sportverein?<br><br>
 
 ## Probetraining
+Frauensport in Zürich Wiedikon und Friesenberg: Gymnastik, Fitness, Pilates, Aqua-Gymnastik und Tanz<br>
+Frauensport in Zürich Albisrieden: Gymnastik<br>
+Frauensport in Zürich Wollishofen: Volleyball.<br><br>
+<b>Jetzt kostenloses Probetraining vereinbaren!</b><br>
 Möchtest du ein Angebot ausprobieren?
 <a href="https://forms.gle/mLfr9rcALtM8HWju7" target="_blank" rel="noopener">Hier kannst du dich per Online anmelden</a>  <br><br>
 
@@ -72,10 +76,7 @@ Möchtest du ein Angebot ausprobieren?
             </div>
         </a>
     </div>
-
-
-
-<div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/volly-plausch-kacheln.jpg' | relative_url }}')">
+    <div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/volly-plausch-kacheln.jpg' | relative_url }}')">
         <a href="{{ '/volleyball-plausch' | relative_url }}">
             <div class="kachel-inhalt">
                 <div class="kachel-titel">Volleyball – Casual Game</div>
@@ -91,10 +92,6 @@ Möchtest du ein Angebot ausprobieren?
             </div>
         </a>
     </div>
-
-
-
-
     <div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/fitness_kachel.png' | relative_url }}')">
         <a href="{{ '/fitness' | relative_url }}">
             <div class="kachel-inhalt">
