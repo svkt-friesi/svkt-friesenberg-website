@@ -10,6 +10,7 @@ permalink: /sen-gym/
     Am Schluss der Stunde werden Dehnungs- und Entspannungsübungen eingebaut.
 
     Die Gelegenheit sich zu treffen, gemeinsam aktiv zu sein und danach bei einem Kaffee zu plaudern, rundet diese sportliche Tätigkeit ab.<br><br>
+    Bewegung, Balance und Beweglichkeit für Seniorinnen in Zürich-Friesenberg. Gemeinsam aktiv bleiben und neue Kontakte knüpfen. Jetzt kostenlos schnuppern!<br><br>
 
     {% include probetraining.md %}
 
