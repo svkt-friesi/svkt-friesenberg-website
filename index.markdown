@@ -17,6 +17,7 @@ Möchtest du ein Angebot ausprobieren?
 <a href="https://forms.gle/mLfr9rcALtM8HWju7" target="_blank" rel="noopener">Hier kannst du dich per Online anmelden</a>  <br><br>
 
 ## Sportangebote
+Entdecke unsere vielfältigen Sportangebote in Zürich-Friesenberg: Fitness, Gymnastik, Pilates, Tanz und Kinderturnen. Volleyball in Zürich Wollishofen. Gymnastik auch in Zürich Albisrieden. Wir freuen uns auf dich!<br><br>
 
 ### Ressort «Jugend»
 
