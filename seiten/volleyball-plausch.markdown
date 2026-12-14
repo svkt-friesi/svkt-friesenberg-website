@@ -9,9 +9,14 @@ permalink: /volleyball-plausch/
     
     <em>The women’s volleyball team (ages 16 and up) meets weekly to play volleyball for an hour. Whether you’re a beginner or have been playing for a while, this group focuses on learning and refining techniques and then putting them into practice during games. We look forward to welcoming many interested women who’d like to play volleyball in this Casual Game group. The group is led by an experienced player from the 1st league.</em><br><br><br>
 
+Du möchtest in Zürich Volleyball spielen? In unserer Plauschgruppe sind Anfängerinnen und erfahrene Spielerinnen willkommen. Komm zum kostenlosen Probetraining!<br><br>
+
+<em>Want to play volleyball in Zurich? Our Volleyball-Casual-Game welcomes both beginners and experienced players. Come join us for a free trial practice!</em><br><br>
+
 {% include probetraining.md %}
 
 <h3><em> Trial Class </em></h3>
+
 
 <em>Would you like to try this out?</em>
 
