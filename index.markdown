@@ -6,10 +6,17 @@ layout: startseite
 title: Sport für Frauen – in Zürich, Friesenberg
 ---
 
-Du möchtest Sport treiben? Du bist neu in Zürich Wiedikon und auf der Suche nach einem neuen Sportverein?<br><br>
+Du möchtest dich bewegen, fit bleiben und gemeinsam mit anderen Sport treiben? Der SVKT Frauensportverein St. Theresia / Friesenberg bietet vielfältige Sportangebote in Zürich-Wiedikon und Umgebung.
+
+Von Gymnastik, Fitness und Volleyball über Pilates, Aqua-Gymnastik und Latin-Aerobic-Dance bis hin zu Mädchen-Turnen und Teen-Dance ist für verschiedene Altersgruppen etwas dabei.
+
+Unser Verein besteht seit 1968. Wir verbinden Bewegung, Gemeinschaft und Freude am Sport.
+
+<b>Neugierig geworden?</b> Komm vorbei und lerne uns bei einem <b>kostenlosen Probetraining</b> kennen!<br><br>
 
 ## Probetraining
-Frauensport in Zürich Wiedikon und Friesenberg: Gymnastik, Fitness, Pilates, Aqua-Gymnastik und Tanz<br>
+Frauensport in Zürich Wiedikon / Friesenberg: Gymnastik, Fitness, Pilates, Aqua-Gymnastik und Tanz<br>
+Für Kinder (Mädchen und Knaben), für Mädchen in Zürich Wiedikon / Friesenberg: Bewegung und Tanz<br>
 Frauensport in Zürich Albisrieden: Gymnastik<br>
 Frauensport in Zürich Wollishofen: Volleyball.<br><br>
 <b>Jetzt kostenloses Probetraining vereinbaren!</b><br>
@@ -143,7 +150,7 @@ Entdecke unsere vielfältigen Sportangebote in Zürich-Friesenberg: Fitness, Gym
     <div class="kachel" style="background-image: url('{{ '/assets/images/kacheln/pilates-kachel.jpg' | relative_url }}')">
         <a href="{{ '/pilates' | relative_url }}">
             <div class="kachel-inhalt">
-                <div class="kachel-titel">Pilates</div>
+                <div class="kachel-titel">Pilates für Frau und Mann</div>
                 <div class="kachel-beschreibung">Semesterbeitrag<br>
                 (pro Lektion Fr. 13.–)</div>
             </div>
