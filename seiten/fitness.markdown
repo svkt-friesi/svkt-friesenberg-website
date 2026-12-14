@@ -7,6 +7,8 @@ permalink: /fitness/
 <div class="grundtext">
     Wer Dynamik und viel Bewegung liebt, ist im Fitness-Training richtig. Das Angebot Fitness wird in 3 Teile aufgebaut. Im ersten Teil gehen die Übungen in Richtung Aerobic, wo Ausdauer und Koordination trainiert wird. Der zweite Teil ist für die Kräftigung gedacht. Beim dritten Teil treten Spiel und Action in den Vordergrund. Der Spass ist in dieser Gruppe immer dabei.<br><br>
 
+Fitness für Frauen in Zürich-Wiedikon: Aerobic, Kräftigung, Koordination und Spiel. Trainiere gemeinsam mit uns und probiere es kostenlos aus!<br><br>
+
 {% include probetraining.md %}
 
 </div>
